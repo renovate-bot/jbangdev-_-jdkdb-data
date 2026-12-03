@@ -1,0 +1,16 @@
+{
+  "architecture": "x86_64",
+  "distro": "openlogic",
+  "features": [ ],
+  "file_type": "pkg",
+  "filename": "openlogic-openjdk-jre-25.0.5.1+2-mac-x64.pkg",
+  "image_type": "jre",
+  "java_version": "25.0.5.1+2",
+  "jvm_impl": "hotspot",
+  "os": "macosx",
+  "release_type": "ga",
+  "size": 0,
+  "url": "https://builds.openlogic.com/downloadJDK/openlogic-openjdk-jre/25.0.5.1+2/openlogic-openjdk-jre-25.0.5.1+2-mac-x64.pkg",
+  "vendor": "openlogic",
+  "version": "25.0.5.1+2"
+}

@@ -1,0 +1,16 @@
+{
+  "architecture": "aarch64",
+  "distro": "temurin",
+  "features": [ ],
+  "file_type": "pkg",
+  "filename": "OpenJDK28U-jdk_aarch64_mac_hotspot_28_28-ea.pkg",
+  "image_type": "jdk",
+  "java_version": "28",
+  "jvm_impl": "hotspot",
+  "os": "macosx",
+  "release_type": "ea",
+  "size": 0,
+  "url": "https://github.com/adoptium/temurin28-binaries/releases/download/jdk-28%2B28-ea-beta/OpenJDK28U-jdk_aarch64_mac_hotspot_28_28-ea.pkg",
+  "vendor": "eclipse",
+  "version": "28+28-ea-beta"
+}
